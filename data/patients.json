@@ -1,0 +1,392 @@
+[
+  {
+    "patient_id": "SYN-IND-9021",
+    "demographics": {
+      "name": "Rajesh Kumar",
+      "age": 52,
+      "gender": "Male",
+      "location": "Tier-2, Tamil Nadu"
+    },
+    "active_conditions": [
+      "Type 2 Diabetes Mellitus",
+      "Essential Hypertension"
+    ],
+    "current_medications": [
+      {"name": "Metformin", "dosage": "500mg", "frequency": "Twice daily"},
+      {"name": "Amlodipine", "dosage": "5mg", "frequency": "Once daily"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-24",
+      "bp_systolic": 145,
+      "bp_diastolic": 92,
+      "heart_rate": 78,
+      "weight_kg": 82,
+      "temperature_f": 98.4,
+      "spo2": 97
+    },
+    "latest_labs": {
+      "hba1c": {"value": 7.8, "last_tested_months_ago": 5},
+      "lipid_panel": {"ldl": 130, "hdl": 38, "total_cholesterol": 220, "last_tested_months_ago": 14},
+      "creatinine": {"value": 1.1, "last_tested_months_ago": 6},
+      "hemoglobin": {"value": 14.2, "last_tested_months_ago": 6}
+    },
+    "visit_history": [
+      {"date": "2026-02-24", "reason": "Follow-up for diabetes and hypertension management", "notes": "Patient complains of occasional dizziness in the morning. Reports irregular medication adherence. Diet not controlled — frequent rice-heavy meals."},
+      {"date": "2025-11-10", "reason": "Routine checkup", "notes": "HbA1c elevated. Advised dietary modification and regular walking."},
+      {"date": "2025-08-05", "reason": "New complaint of numbness in feet", "notes": "Peripheral neuropathy screening done. Advised B12 supplementation."}
+    ]
+  },
+  {
+    "patient_id": "SYN-IND-9022",
+    "demographics": {
+      "name": "Priya Sharma",
+      "age": 34,
+      "gender": "Female",
+      "location": "Tier-3, Madhya Pradesh"
+    },
+    "active_conditions": [
+      "Iron Deficiency Anemia",
+      "Hypothyroidism"
+    ],
+    "current_medications": [
+      {"name": "Ferrous Sulfate", "dosage": "200mg", "frequency": "Once daily"},
+      {"name": "Levothyroxine", "dosage": "50mcg", "frequency": "Once daily (empty stomach)"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-20",
+      "bp_systolic": 110,
+      "bp_diastolic": 72,
+      "heart_rate": 88,
+      "weight_kg": 58,
+      "temperature_f": 98.6,
+      "spo2": 98
+    },
+    "latest_labs": {
+      "hemoglobin": {"value": 9.8, "last_tested_months_ago": 2},
+      "tsh": {"value": 6.2, "last_tested_months_ago": 4},
+      "ferritin": {"value": 12, "last_tested_months_ago": 2},
+      "vitamin_b12": {"value": 280, "last_tested_months_ago": 6}
+    },
+    "visit_history": [
+      {"date": "2026-02-20", "reason": "Follow-up for anemia and thyroid", "notes": "Patient reports persistent fatigue and hair loss. Feeling cold frequently. Irregular periods. Ferritin still low despite supplementation."},
+      {"date": "2025-12-15", "reason": "Routine thyroid follow-up", "notes": "TSH slightly above normal. Dose adjustment considered."}
+    ]
+  },
+  {
+    "patient_id": "SYN-IND-9023",
+    "demographics": {
+      "name": "Mohammed Ansari",
+      "age": 65,
+      "gender": "Male",
+      "location": "Tier-2, Uttar Pradesh"
+    },
+    "active_conditions": [
+      "Chronic Obstructive Pulmonary Disease (COPD)",
+      "Type 2 Diabetes Mellitus",
+      "Coronary Artery Disease"
+    ],
+    "current_medications": [
+      {"name": "Tiotropium Inhaler", "dosage": "18mcg", "frequency": "Once daily"},
+      {"name": "Metformin", "dosage": "1000mg", "frequency": "Twice daily"},
+      {"name": "Aspirin", "dosage": "75mg", "frequency": "Once daily"},
+      {"name": "Atorvastatin", "dosage": "20mg", "frequency": "Once daily at night"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-18",
+      "bp_systolic": 138,
+      "bp_diastolic": 85,
+      "heart_rate": 82,
+      "weight_kg": 70,
+      "temperature_f": 98.8,
+      "spo2": 92
+    },
+    "latest_labs": {
+      "hba1c": {"value": 8.2, "last_tested_months_ago": 7},
+      "lipid_panel": {"ldl": 95, "hdl": 42, "total_cholesterol": 185, "last_tested_months_ago": 8},
+      "creatinine": {"value": 1.4, "last_tested_months_ago": 3},
+      "hemoglobin": {"value": 12.8, "last_tested_months_ago": 3},
+      "bnp": {"value": 180, "last_tested_months_ago": 6}
+    },
+    "visit_history": [
+      {"date": "2026-02-18", "reason": "Breathlessness worsening over 2 weeks", "notes": "Patient reports increasing dyspnea on exertion. Using inhaler more frequently. Occasional chest tightness. Ex-smoker (quit 5 years ago). SpO2 borderline low."},
+      {"date": "2025-12-01", "reason": "Cardiac follow-up", "notes": "Stable angina. ECG normal sinus. Advised stress test."},
+      {"date": "2025-09-15", "reason": "COPD exacerbation", "notes": "Short course of prednisolone given. Inhaler technique reviewed."}
+    ]
+  },
+  {
+    "patient_id": "SYN-IND-9024",
+    "demographics": {
+      "name": "Lakshmi Devi",
+      "age": 45,
+      "gender": "Female",
+      "location": "Rural, Rajasthan"
+    },
+    "active_conditions": [
+      "Rheumatoid Arthritis",
+      "Vitamin D Deficiency"
+    ],
+    "current_medications": [
+      {"name": "Methotrexate", "dosage": "15mg", "frequency": "Once weekly"},
+      {"name": "Folic Acid", "dosage": "5mg", "frequency": "Daily (except Methotrexate day)"},
+      {"name": "Cholecalciferol", "dosage": "60000 IU", "frequency": "Once weekly"},
+      {"name": "Hydroxychloroquine", "dosage": "200mg", "frequency": "Twice daily"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-15",
+      "bp_systolic": 122,
+      "bp_diastolic": 78,
+      "heart_rate": 74,
+      "weight_kg": 65,
+      "temperature_f": 98.6,
+      "spo2": 98
+    },
+    "latest_labs": {
+      "esr": {"value": 42, "last_tested_months_ago": 2},
+      "crp": {"value": 8.5, "last_tested_months_ago": 2},
+      "vitamin_d": {"value": 18, "last_tested_months_ago": 3},
+      "hemoglobin": {"value": 11.2, "last_tested_months_ago": 2},
+      "liver_function": {"alt": 28, "ast": 32, "last_tested_months_ago": 2}
+    },
+    "visit_history": [
+      {"date": "2026-02-15", "reason": "Joint pain and stiffness worsening", "notes": "Patient reports morning stiffness lasting >1 hour. Swelling in MCPs and PIPs bilaterally. Difficulty with daily tasks like cooking and washing. ESR and CRP elevated."},
+      {"date": "2025-11-20", "reason": "Methotrexate monitoring", "notes": "LFTs within normal range. Disease activity moderate. Advised to continue current regimen."}
+    ]
+  },
+  {
+    "patient_id": "SYN-IND-9025",
+    "demographics": {
+      "name": "Arjun Reddy",
+      "age": 28,
+      "gender": "Male",
+      "location": "Tier-1, Telangana"
+    },
+    "active_conditions": [
+      "Asthma (Moderate Persistent)",
+      "Allergic Rhinitis"
+    ],
+    "current_medications": [
+      {"name": "Budesonide+Formoterol Inhaler", "dosage": "200/6mcg", "frequency": "Twice daily"},
+      {"name": "Montelukast", "dosage": "10mg", "frequency": "Once daily at night"},
+      {"name": "Cetirizine", "dosage": "10mg", "frequency": "Once daily as needed"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-22",
+      "bp_systolic": 118,
+      "bp_diastolic": 76,
+      "heart_rate": 72,
+      "weight_kg": 75,
+      "temperature_f": 98.4,
+      "spo2": 97
+    },
+    "latest_labs": {
+      "ige_total": {"value": 450, "last_tested_months_ago": 8},
+      "eosinophil_count": {"value": 680, "last_tested_months_ago": 3},
+      "spirometry_fev1_percent": {"value": 78, "last_tested_months_ago": 6}
+    },
+    "visit_history": [
+      {"date": "2026-02-22", "reason": "Asthma review — increased wheezing at night", "notes": "Patient reports nocturnal cough and wheezing 3-4 times/week. Exercise tolerance reduced. Uses rescue inhaler 4-5 times/week. Exposed to construction dust at workplace."},
+      {"date": "2025-10-10", "reason": "Annual asthma review", "notes": "Spirometry showed mild obstruction. Peak flow diary reviewed. Technique satisfactory."}
+    ]
+  },
+  {
+    "patient_id": "SYN-IND-9026",
+    "demographics": {
+      "name": "Sunita Patel",
+      "age": 60,
+      "gender": "Female",
+      "location": "Tier-2, Gujarat"
+    },
+    "active_conditions": [
+      "Osteoporosis",
+      "Type 2 Diabetes Mellitus",
+      "Essential Hypertension"
+    ],
+    "current_medications": [
+      {"name": "Alendronate", "dosage": "70mg", "frequency": "Once weekly"},
+      {"name": "Calcium + Vitamin D3", "dosage": "500mg+250IU", "frequency": "Twice daily"},
+      {"name": "Glimepiride", "dosage": "2mg", "frequency": "Once daily before breakfast"},
+      {"name": "Telmisartan", "dosage": "40mg", "frequency": "Once daily"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-10",
+      "bp_systolic": 148,
+      "bp_diastolic": 88,
+      "heart_rate": 76,
+      "weight_kg": 68,
+      "temperature_f": 98.2,
+      "spo2": 97
+    },
+    "latest_labs": {
+      "hba1c": {"value": 7.2, "last_tested_months_ago": 4},
+      "dexa_tscore": {"value": -2.8, "last_tested_months_ago": 12},
+      "calcium": {"value": 8.8, "last_tested_months_ago": 3},
+      "vitamin_d": {"value": 22, "last_tested_months_ago": 3},
+      "creatinine": {"value": 0.9, "last_tested_months_ago": 4},
+      "hemoglobin": {"value": 11.8, "last_tested_months_ago": 4}
+    },
+    "visit_history": [
+      {"date": "2026-02-10", "reason": "Back pain and osteoporosis follow-up", "notes": "Patient complains of chronic lower back pain. Worried about fracture risk. Last DEXA showed T-score -2.8. Compliance with alendronate good. BP slightly elevated today."},
+      {"date": "2025-10-05", "reason": "Diabetes review", "notes": "HbA1c improving. Fasting sugars 130-150 range. Advised continued dietary control."}
+    ]
+  },
+  {
+    "patient_id": "SYN-IND-9027",
+    "demographics": {
+      "name": "Vikram Singh",
+      "age": 42,
+      "gender": "Male",
+      "location": "Tier-2, Punjab"
+    },
+    "active_conditions": [
+      "Non-Alcoholic Fatty Liver Disease (NAFLD)",
+      "Obesity",
+      "Dyslipidemia"
+    ],
+    "current_medications": [
+      {"name": "Atorvastatin", "dosage": "10mg", "frequency": "Once daily at night"},
+      {"name": "Ursodeoxycholic Acid", "dosage": "300mg", "frequency": "Twice daily"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-12",
+      "bp_systolic": 132,
+      "bp_diastolic": 84,
+      "heart_rate": 80,
+      "weight_kg": 105,
+      "temperature_f": 98.6,
+      "spo2": 98,
+      "bmi": 33.5
+    },
+    "latest_labs": {
+      "liver_function": {"alt": 68, "ast": 55, "last_tested_months_ago": 2},
+      "lipid_panel": {"ldl": 165, "hdl": 34, "triglycerides": 280, "total_cholesterol": 260, "last_tested_months_ago": 2},
+      "fasting_glucose": {"value": 118, "last_tested_months_ago": 2},
+      "hba1c": {"value": 6.1, "last_tested_months_ago": 4},
+      "hemoglobin": {"value": 15.0, "last_tested_months_ago": 2}
+    },
+    "visit_history": [
+      {"date": "2026-02-12", "reason": "NAFLD follow-up and weight management", "notes": "Patient has gained 3 kg since last visit. Liver enzymes still elevated. Reports sedentary lifestyle and frequent outside food. USG abdomen shows Grade 2 fatty liver. Fasting glucose borderline — prediabetic range."},
+      {"date": "2025-11-01", "reason": "Lipid panel review", "notes": "LDL and triglycerides high. Statin dose reviewed. Strongly advised lifestyle modification and weight loss."}
+    ]
+  },
+  {
+    "patient_id": "SYN-IND-9028",
+    "demographics": {
+      "name": "Anjali Nair",
+      "age": 38,
+      "gender": "Female",
+      "location": "Tier-1, Kerala"
+    },
+    "active_conditions": [
+      "Polycystic Ovary Syndrome (PCOS)",
+      "Insulin Resistance",
+      "Anxiety Disorder"
+    ],
+    "current_medications": [
+      {"name": "Metformin", "dosage": "500mg", "frequency": "Twice daily"},
+      {"name": "Myo-Inositol", "dosage": "2g", "frequency": "Twice daily"},
+      {"name": "Escitalopram", "dosage": "10mg", "frequency": "Once daily"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-19",
+      "bp_systolic": 120,
+      "bp_diastolic": 78,
+      "heart_rate": 84,
+      "weight_kg": 72,
+      "temperature_f": 98.4,
+      "spo2": 98
+    },
+    "latest_labs": {
+      "fasting_glucose": {"value": 108, "last_tested_months_ago": 2},
+      "fasting_insulin": {"value": 22, "last_tested_months_ago": 2},
+      "hba1c": {"value": 5.9, "last_tested_months_ago": 4},
+      "testosterone_total": {"value": 68, "last_tested_months_ago": 6},
+      "tsh": {"value": 3.8, "last_tested_months_ago": 6},
+      "hemoglobin": {"value": 12.0, "last_tested_months_ago": 2}
+    },
+    "visit_history": [
+      {"date": "2026-02-19", "reason": "PCOS follow-up and mental health review", "notes": "Patient reports irregular cycles (35-45 day intervals). Acne has improved with treatment. Weight stable. Anxiety manageable with medication but reports work-related stress. Sleep quality poor."},
+      {"date": "2025-11-25", "reason": "Insulin resistance monitoring", "notes": "Fasting insulin elevated. HOMA-IR score calculated at 5.8. Lifestyle counseling provided."}
+    ]
+  },
+  {
+    "patient_id": "SYN-IND-9029",
+    "demographics": {
+      "name": "Ramesh Iyer",
+      "age": 70,
+      "gender": "Male",
+      "location": "Tier-2, Karnataka"
+    },
+    "active_conditions": [
+      "Chronic Kidney Disease (Stage 3)",
+      "Type 2 Diabetes Mellitus",
+      "Essential Hypertension",
+      "Benign Prostatic Hyperplasia"
+    ],
+    "current_medications": [
+      {"name": "Insulin Glargine", "dosage": "20 units", "frequency": "Once daily at bedtime"},
+      {"name": "Losartan", "dosage": "50mg", "frequency": "Once daily"},
+      {"name": "Furosemide", "dosage": "40mg", "frequency": "Once daily morning"},
+      {"name": "Tamsulosin", "dosage": "0.4mg", "frequency": "Once daily at night"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-16",
+      "bp_systolic": 155,
+      "bp_diastolic": 90,
+      "heart_rate": 70,
+      "weight_kg": 74,
+      "temperature_f": 98.2,
+      "spo2": 96
+    },
+    "latest_labs": {
+      "creatinine": {"value": 2.1, "last_tested_months_ago": 1},
+      "egfr": {"value": 38, "last_tested_months_ago": 1},
+      "hba1c": {"value": 7.5, "last_tested_months_ago": 3},
+      "potassium": {"value": 5.2, "last_tested_months_ago": 1},
+      "hemoglobin": {"value": 10.8, "last_tested_months_ago": 1},
+      "urine_albumin_creatinine_ratio": {"value": 180, "last_tested_months_ago": 1}
+    },
+    "visit_history": [
+      {"date": "2026-02-16", "reason": "CKD monitoring and BP control", "notes": "Patient reports mild pedal edema. Urine output adequate. Potassium borderline high — may need dietary restriction. eGFR stable at 38. BP poorly controlled despite losartan. Hemoglobin dropping — may need EPO evaluation."},
+      {"date": "2025-12-20", "reason": "Diabetes and kidney review", "notes": "Creatinine trending up. Nephrology referral discussed. Insulin dose adjusted."},
+      {"date": "2025-09-10", "reason": "BPH symptoms review", "notes": "Nocturia improved with tamsulosin. IPSS score 14 (moderate)."}
+    ]
+  },
+  {
+    "patient_id": "SYN-IND-9030",
+    "demographics": {
+      "name": "Deepa Mukherjee",
+      "age": 48,
+      "gender": "Female",
+      "location": "Tier-1, West Bengal"
+    },
+    "active_conditions": [
+      "Major Depressive Disorder",
+      "Migraine with Aura",
+      "Essential Hypertension"
+    ],
+    "current_medications": [
+      {"name": "Sertraline", "dosage": "100mg", "frequency": "Once daily"},
+      {"name": "Propranolol", "dosage": "40mg", "frequency": "Twice daily"},
+      {"name": "Sumatriptan", "dosage": "50mg", "frequency": "As needed for acute migraine"}
+    ],
+    "latest_vitals": {
+      "date_recorded": "2026-02-21",
+      "bp_systolic": 135,
+      "bp_diastolic": 86,
+      "heart_rate": 68,
+      "weight_kg": 63,
+      "temperature_f": 98.4,
+      "spo2": 98
+    },
+    "latest_labs": {
+      "tsh": {"value": 2.8, "last_tested_months_ago": 8},
+      "vitamin_b12": {"value": 320, "last_tested_months_ago": 8},
+      "hemoglobin": {"value": 12.5, "last_tested_months_ago": 6},
+      "lipid_panel": {"ldl": 128, "hdl": 48, "total_cholesterol": 210, "last_tested_months_ago": 10}
+    },
+    "visit_history": [
+      {"date": "2026-02-21", "reason": "Depression follow-up and migraine management", "notes": "Patient reports improved mood on sertraline but still has low energy. Migraine frequency reduced to 2-3 episodes/month (was 6-8). Sleep improved. Appetite normal. PHQ-9 score 12 (moderate). Concerned about long-term medication use."},
+      {"date": "2025-11-15", "reason": "Migraine frequency increasing", "notes": "Propranolol added as prophylaxis. Migraine diary reviewed. Triggers identified: stress, irregular sleep."}
+    ]
+  }
+]
